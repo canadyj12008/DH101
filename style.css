@@ -1445,7 +1445,7 @@ footer a:hover {
   object-position: center var(--crop, 50%);
 }
 
-.nav-card[href="index.html"] { --crop: 36%; }
+.nav-card[href="week03.html"] { --crop: 36%; }
 .nav-card[href="week08.html"] { --crop: 53%; }
 .nav-card[href="week11.html"] { --crop: 29%; }
 .nav-card[href="week12.html"] { --crop: 38%; }
@@ -1542,6 +1542,202 @@ footer a:hover {
 @media (prefers-reduced-motion: reduce) {
   .nav-card:hover {
     transform: none;
+  }
+}
+
+
+/* Portfolio homepage */
+.nav-thumb--home {
+  --thumb-color: #285bb5;
+  font-size: 2.2rem;
+}
+
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(3.75rem, 9vw, 8rem);
+  border-bottom: 1px solid var(--border-subtle);
+  background:
+    linear-gradient(90deg, #060a14 6%, #060a14c4 55%, #060a1433),
+    repeating-linear-gradient(0deg, transparent 0 31px, #7dd3fc16 31px 32px),
+    repeating-linear-gradient(90deg, transparent 0 31px, #7dd3fc16 31px 32px),
+    #0c1630;
+}
+
+.home-hero::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: clamp(25rem, 60vw, 56rem);
+  aspect-ratio: 1;
+  right: -8%;
+  top: 50%;
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(circle, transparent 0 35px, #7dd3fc4d 36px 37px, transparent 38px 54px),
+    radial-gradient(circle at 49% 52%, #0862ac, #132d68 55%, transparent 70%);
+  mask-image: radial-gradient(circle, #000 8%, #000b 38%, transparent 69%);
+  transform: translateY(-50%);
+  animation: home-orbit 12s ease-in-out infinite alternate;
+}
+
+@keyframes home-orbit {
+  to { transform: translate(-4%, -52%) scale(1.13); }
+}
+
+.home-welcome h1 {
+  max-width: 14ch;
+  margin: 0 0 1.15rem;
+  font-size: clamp(2.3rem, 6vw, 5.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+
+.home-welcome h1 span {
+  color: var(--electric-blue-bright);
+}
+
+.home-kicker {
+  margin-bottom: 0.65rem;
+  color: var(--electric-blue-bright);
+  font: 600 0.85rem/1.5 var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.home-subtitle {
+  margin-bottom: 1.65rem;
+  font-size: clamp(0.95rem, 2vw, 1.12rem);
+}
+
+.home-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--electric-blue);
+  border-radius: var(--radius-sm);
+  background: var(--primary-btn);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 180ms ease, box-shadow 180ms ease;
+}
+
+.home-cta:hover {
+  background: var(--primary-btn-hover);
+  color: #fff;
+  box-shadow: 0 0 20px #38bdf854;
+}
+
+.home-content {
+  display: grid;
+  gap: clamp(2.75rem, 6vw, 5rem);
+  padding-block: clamp(2.75rem, 6vw, 5rem);
+}
+
+.home-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 1rem;
+}
+
+.home-about,
+.home-portfolio,
+.home-reflection {
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, #14233b, #0b1120);
+}
+
+.home-about {
+  display: grid;
+  grid-template-columns: minmax(4.5rem, 8rem) 1fr;
+  align-items: center;
+  gap: 1rem;
+}
+
+.home-content h2 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.45rem, 3vw, 2.15rem);
+}
+
+.home-portrait {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 35%;
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius-md);
+}
+
+.home-projects {
+  scroll-margin-top: 10rem;
+}
+
+#main-content:has(.home-hero) {
+  scroll-margin-top: 9rem;
+}
+
+.home-project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 1rem;
+}
+
+.home-project-grid .nav-card {
+  grid-template-rows: auto 1fr;
+  scroll-snap-align: none;
+}
+
+.home-project-grid .nav-thumb {
+  aspect-ratio: 16 / 9;
+  font-size: 3rem;
+}
+
+.home-project-grid .nav-thumb--words {
+  font-size: 0.78rem;
+}
+
+.home-project-grid .nav-thumb--words strong {
+  font-size: 1.25rem;
+}
+
+.home-project-grid .nav-caption {
+  padding: 0.75rem 0.85rem;
+  font-size: 1rem;
+}
+
+.home-project-grid .nav-week {
+  font-size: 0.7rem;
+}
+
+.home-reflection {
+  padding: clamp(1.2rem, 5vw, 3.25rem);
+}
+
+.home-reflection p {
+  max-width: 72ch;
+}
+
+@media (max-width: 720px) {
+  .home-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero::before {
+    right: -48%;
+    opacity: 0.62;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero::before {
+    animation: none;
   }
 }
 

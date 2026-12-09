@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Week 3</title>
+  <title>Jake Canady | DH101 Digital Humanities Portfolio</title>
   <link rel="stylesheet" href="style.css">
   <script src="project-nav.js" defer></script>
 </head>
@@ -17,6 +17,10 @@
         <button class="nav-arrow nav-arrow--previous" type="button" aria-label="Scroll projects left" aria-controls="project-navigation" hidden><span aria-hidden="true">&#8592;</span></button>
         <div class="nav-track" id="project-navigation">
           <a class="nav-card" href="index.html" aria-current="page">
+            <span class="nav-thumb nav-thumb--home" aria-hidden="true">&#8962;</span>
+            <span class="nav-caption">Home</span>
+          </a>
+          <a class="nav-card" href="week03.html">
             <span class="nav-thumb"><img src="assets/images/week03-ai-selfie.png" alt="" loading="lazy"></span>
             <span class="nav-caption"><span class="nav-week">Week 3</span> Selfie</span>
           </a>
@@ -70,75 +74,99 @@
     </div>
   </nav>
 
-  <header>
-    <div class="container">
-      <h1>Week 3 – Selfie &amp; Identity</h1>
-      <p class="meta">
-        <strong>Model Student Submission</strong> &bull; AHI 101 – Week 3 Make<br>
-        <strong>Student:</strong> Jake Canady &bull; <strong>Project:</strong> AI Selfie<br>
-        <strong>Tools Used:</strong> ChatGPT (image generation), Canva (image editing)
-      </p>
-    </div>
-  </header>
-
-  <main id="main-content" class="container">
-    <section class="card">
-      <h2>The Artifacts</h2>
-      <div class="gallery">
-        <figure class="gallery-item">
-          <img src="assets/images/week03-remixed-selfie.jpg" alt="Original photographic reference selfie of Jake Canady in a dorm room smiling with messy brown hair and a dark shirt">
-          <figcaption>
-            <strong>Original Photo (Reference)</strong>
-            <p>Original selfie taken in a dorm room, used as the comparison baseline.</p>
-          </figcaption>
-        </figure>
-
-        <figure class="gallery-item">
-          <img src="assets/images/week03-ai-selfie.png" alt="AI-generated photorealistic portrait of an 18-year-old college student with idealized facial symmetry, styled hair, smooth skin, and a defined jawline in a dorm room">
-          <figcaption>
-            <strong>Image 1: AI-Generated Selfie</strong>
-            <p>The first image shows a college student with symmetrical features, smooth skin, strong jawline, and a smiling expression. The background is a dorm room. The face looks realistic but generic.</p>
-          </figcaption>
-        </figure>
-
-        <figure class="gallery-item">
-          <img src="assets/images/week03-remixed-selfie.png" alt="Remixed AI-generated selfie annotated in Canva with handwritten notes, circles, and arrows highlighting modified facial features, tan skin, altered jawline, and idealized symmetry">
-          <figcaption>
-            <strong>Image 2: Remixed Selfie</strong>
-            <p>In the second image, I added handwritten notes and annotations in Canva pointing out how the generated features differ from mine and skew toward conventional attractiveness.</p>
-          </figcaption>
-        </figure>
+  <main id="main-content">
+    <section class="home-hero" aria-labelledby="welcome-title">
+      <div class="container home-welcome">
+        <p class="home-kicker">Jake Canady</p>
+        <h1 id="welcome-title">Welcome to My <span>Digital Humanities Portfolio.</span></h1>
+        <p class="home-subtitle">Denison University | Digital Humanities 101 | Fall 2026.</p>
+        <a class="home-cta" href="#semester-projects">Explore My Projects <span aria-hidden="true">&#8595;</span></a>
       </div>
     </section>
 
-    <section class="card">
-      <h2>Process Notes</h2>
-      <ul>
-        <li><strong>How did you make this?</strong> Generated an initial portrait image using ChatGPT based on a descriptive prompt, then imported it into Canva to add handwritten notes and arrows comparing the generated features with my actual appearance.</li>
-        <li><strong>What tools did you use?</strong> ChatGPT (image generation), Canva (image editing).</li>
-        <li><strong>What decisions did you make?</strong> Rather than accepting the AI-generated selfie as a flattering or &ldquo;improved&rdquo; version of myself, I chose to annotate the specific ways AI modified my features (jawline, nose, hair texture, skin tone, symmetry) toward a generic standard of attractiveness.</li>
-      </ul>
-    </section>
+    <div class="container home-content">
+      <div class="home-intro">
+        <section class="home-about" aria-labelledby="about-title">
+          <!-- Replace the photo source and alt text here to update the portrait. -->
+          <img class="home-portrait" src="assets/images/week03-remixed-selfie.jpg" alt="Jake Canady smiling in his dorm room" width="140" height="175">
+          <div>
+            <h2 id="about-title">About Me</h2>
+            <!-- Edit this paragraph to update the biography. -->
+            <p>I'm Jake Canady, a freshman and student-athlete at Denison University. I'm interested in global commerce, sports, music, and technology.</p>
+          </div>
+        </section>
+        <section class="home-portfolio" aria-labelledby="portfolio-title">
+          <h2 id="portfolio-title">About This Portfolio</h2>
+          <p>This site brings together my work from DH101. Throughout the semester, I used AI to explore digital identity, storytelling, music, and games. I also mapped the networks behind AI and looked at how the technology affects workers, the environment, and society.</p>
+        </section>
+      </div>
 
-    <section class="card">
-      <h2>Reflection</h2>
-      <p>When I look at the ai generated selfie, I can see some parts of myself, but I don’t think the image represents me very accurately . The image shows a college student in a dorm room with smooth skin, symmetrical features, a strong jawline, and a smiling expression. While the setting makes sense for me as a college student, the person in the image looks more like a generic version of an attractive college student rather than me. The ai made my face look more polished and attractive than I typically look. I can see myself in the image because it is supposed to be based on me and includes some general parts of my appearance. However, I do not see myself while looking at specific facial features. “My” jawline is more defined, nose is smaller, eyes are more symmetrical, hair has much more flow to it, and skin is much more tan.These changes made me realize that ai can change someone's identity as it makes assumptions about what looks better/more attractive. For my second image, I added handwritten notes and arrows pointing at the features that were different from mine. I wanted to show that the AI generated image was not an accurate representation of me. Instead of just accepting the image as a better version of myself, I pointed out the ways ai edited my appearance. This helped me think about how ai can change a person into a generic image based on basic ideas of attractiveness.</p>
-    </section>
+      <section class="home-projects" id="semester-projects" aria-labelledby="projects-title" tabindex="-1">
+        <h2 id="projects-title">My Semester at a Glance</h2>
+        <div class="home-project-grid">
+          <a class="nav-card" href="week03.html">
+            <span class="nav-thumb"><img src="assets/images/week03-ai-selfie.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 3</span> Selfie</span>
+          </a>
+          <a class="nav-card" href="week04.html">
+            <span class="nav-thumb"><img src="assets/images/week04-panel-1.jpg" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 4</span> Comic</span>
+          </a>
+          <a class="nav-card" href="week05.html">
+            <span class="nav-thumb" aria-hidden="true">&#9654;<video src="assets/images/week05-court-celebration.mp4" muted playsinline preload="metadata" tabindex="-1"></video></span>
+            <span class="nav-caption"><span class="nav-week">Week 5</span> GIF</span>
+          </a>
+          <a class="nav-card" href="week06.html">
+            <span class="nav-thumb nav-thumb--words" aria-hidden="true"><strong>ANCHOR</strong><span>story</span><span>themes</span></span>
+            <span class="nav-caption"><span class="nav-week">Week 6</span> Text Analysis</span>
+          </a>
+          <a class="nav-card" href="week07.html">
+            <span class="nav-thumb nav-thumb--map" aria-hidden="true">&#128506;&#65039;</span>
+            <span class="nav-caption"><span class="nav-week">Week 7</span> Map</span>
+          </a>
+          <a class="nav-card" href="week08.html">
+            <span class="nav-thumb"><img src="assets/images/week08-palladio-network.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 8</span> Network</span>
+          </a>
+          <a class="nav-card" href="week09.html">
+            <span class="nav-thumb nav-thumb--music" aria-hidden="true">&#127911;</span>
+            <span class="nav-caption"><span class="nav-week">Week 9</span> Music</span>
+          </a>
+          <a class="nav-card" href="week10.html">
+            <span class="nav-thumb nav-thumb--game" aria-hidden="true">&#127918;</span>
+            <span class="nav-caption"><span class="nav-week">Week 10</span> Game</span>
+          </a>
+          <a class="nav-card" href="week11.html">
+            <span class="nav-thumb"><img src="assets/images/week11-infographic.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 11</span> Labor</span>
+          </a>
+          <a class="nav-card" href="week12.html">
+            <span class="nav-thumb"><img src="assets/images/week12-carbon-infographic.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 12</span> Ecology</span>
+          </a>
+          <a class="nav-card" href="week13.html">
+            <span class="nav-thumb"><img src="assets/images/week13-speculative-flyer.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 13</span> Futures</span>
+          </a>
+        </div>
+      </section>
 
-    <section class="card">
-      <h2>Attribution &amp; AI-Use Statement</h2>
-      <ul>
-        <li><strong>AI Tool Used:</strong> ChatGPT</li>
-        <li><strong>Prompt (summary):</strong> &ldquo;Create a realistic selfie of an 18 year old student with messy brown hair with the facial proportions of someone who is 6’4 215 pounds brown, eyes.&rdquo;</li>
-        <li><strong>AI Output:</strong> Generated the initial portrait image</li>
-        <li><strong>My Contribution:</strong> Generated the image, annotated in Canva and wrote my reflection</li>
-      </ul>
-    </section>
+      <section class="home-reflection" aria-labelledby="reflection-title">
+        <p class="home-kicker">Semester Reflection</p>
+        <h2 id="reflection-title">What does it mean to be human in the age of AI?</h2>
+        <p>Coming into this semester, I viewed AI primarily as a tool that made my life easier. I never really questioned how it worked, where its information came from, or the consequences that came with using it. Throughout this course, I have gained a much better understanding of AI beyond what we see on our screens. From creating music and interactive games to researching the environmental impact of AI, each project allowed me to look at artificial intelligence from a different perspective.</p>
+        <p>One of the projects I particularly enjoyed was creating music using AI. As someone who enjoys listening to music, I found it fascinating that I could generate songs across multiple genres by simply describing what I wanted. However, it also made me question the difference between human and artificial creativity. When an artist creates a song based on a personal experience, there is often a deeper meaning behind the lyrics. AI can recreate the sound and style of that music, but it has never actually experienced the emotions that inspired it. I think this is an important distinction between humans and AI.</p>
+        <p>Another project that stood out to me was my final speculative artifact, where I imagined a future in which AI becomes part of professional sports. As a college athlete and someone who has always loved sports, I wanted to explore a future that would personally affect something I care about. A large part of what makes sports so special is watching athletes overcome adversity, develop their abilities, and accomplish things they have worked toward their entire lives. If artificial intelligence were to replace human athletes, I think sports would lose much of their meaning. Even if AI could perform at a higher level than humans, would those accomplishments really be as impressive?</p>
+        <p>This course also opened my eyes to the negative impacts of AI that I had never really considered. While researching invisible labor, I learned about the workers who receive very little recognition or compensation despite contributing to the development of AI. My environmental research also surprised me, especially when I discovered that training GPT-3 produced approximately 552 metric tons of carbon emissions. These projects made me realize that something that feels so convenient to us can come at a significant cost to other people and the environment.</p>
+        <p>As far as the debate between humanity and AI goes, I believe AI should be used to enhance human abilities rather than replace them. As a college student, I understand how tempting it can be to rely on AI because of how quickly it can provide answers. However, there is something valuable about struggling with a difficult task, making mistakes, and eventually figuring it out yourself. Whether that is in the classroom, in athletics, or in everyday life, those experiences help shape who we become as individuals.</p>
+        <p>Ultimately, I believe being human in the age of AI means maintaining our individuality, curiosity, creativity, and ability to think independently. I am excited to see what AI will be capable of in the future, but I also believe there should be boundaries on how much we allow it to replace. My biggest takeaway from this course is that just because AI can do something for us does not necessarily mean it should. I hope we can continue to benefit from technological advancements without losing appreciation for the human effort and experiences that make life meaningful.</p>
+      </section>
+    </div>
   </main>
 
   <footer>
     <div class="container">
-      <p>DH101: Critical Making &bull; <a href="accessibility.html">Accessibility Statement</a> &bull; <a href="makes/week03.md">View Week 3 Markdown Document</a></p>
+      <p>Jake Canady &bull; DH101 &bull; <a href="accessibility.html">Accessibility Statement</a></p>
     </div>
   </footer>
 </body>
