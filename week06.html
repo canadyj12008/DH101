@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 6 – Text &amp; Distant Reading</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <nav class="site-nav" aria-label="Main Navigation">
+    <div class="container nav-container">
+      <span class="nav-brand">DH101</span>
+      <div class="nav-links">
+        <a href="index.html">Week 3: Selfie</a>
+        <a href="week04.html">Week 4: Comic</a>
+        <a href="week05.html">Week 5: GIF</a>
+        <a href="week06.html" class="active" aria-current="page">Week 6: Text Analysis</a>
+        <a href="week07.html">Week 7: Map</a>
+        <a href="week08.html">Week 8: Network</a>
+        <a href="week09.html">Week 9: Music</a>
+        <a href="week10.html">Week 10: Game</a>
+        <a href="week11.html">Week 11: Labor</a>
+        <a href="week12.html">Week 12: Ecology</a>
+        <a href="week13.html">Week 13: Futures</a>
+        <a href="accessibility.html">Accessibility</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="container">
+      <div class="badge">Model Student Submission</div>
+      <h1>Week 6 – Text &amp; Distant Reading</h1>
+      <p class="subtitle">&ldquo;Voyant vs GPT&rdquo;</p>
+      <p class="meta">
+        <strong>Course:</strong> AHI 101 &bull; 
+        <strong>Student:</strong> Jake Canady &bull; 
+        <strong>Text Analyzed:</strong> <a href="https://docs.google.com/document/d/1AYm98IcvADlJgbufC0Ls9RRtW42j4Blchu4oJl8Pdr0/edit?usp=sharing" target="_blank" rel="noopener">“The Anchor of Aethelgard” by Clara Thorne (Google Docs)</a>
+      </p>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="card">
+      <h2>The Artifact: Voyant vs. GPT Analysis</h2>
+      <p class="section-intro">Comparing algorithmic textual pattern discovery against generative LLM interpretation.</p>
+
+      <div class="gallery" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+        <!-- Voyant Analysis Card -->
+        <div class="gallery-item" style="padding: 1.5rem; background: #ffffff;">
+          <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+            <span style="font-size: 1.5rem;" aria-hidden="true">🔍</span>
+            <h3 style="font-size: 1.15rem; color: #1f2328; margin: 0;">Voyant Analysis (Summary)</h3>
+          </div>
+          <p style="color: var(--text-color); font-size: 0.95rem; line-height: 1.5; margin-bottom: 1rem;">
+            Voyant revealed that the most commonly used words in the short story were <em>Clara</em>, <em>fluid</em>, <em>watch</em>, and <em>reservoir</em>. Trends revealed that lots of references about water were made near the end of the story (<em>reservoir</em>, <em>fluid</em>, <em>rain</em>).
+          </p>
+          <div class="panel-scene" style="border-left-color: #0969da;">
+            <span class="scene-label">Takeaway:</span>
+            The word cloud makes frequent terms bigger, but cannot show context or semantic connections. Useful for rapid distant reading through charts and frequency lists.
+          </div>
+        </div>
+
+        <!-- GPT Analysis Card -->
+        <div class="gallery-item" style="padding: 1.5rem; background: #ffffff;">
+          <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+            <span style="font-size: 1.5rem;" aria-hidden="true">🤖</span>
+            <h3 style="font-size: 1.15rem; color: #1f2328; margin: 0;">GPT Analysis (Summary)</h3>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 0.75rem;">
+            <strong>Prompt:</strong> &ldquo;Can you please provide a literary/rhetorical analysis&rdquo;
+          </p>
+          <p style="color: var(--text-color); font-size: 0.95rem; line-height: 1.5; margin-bottom: 1rem;">
+            GPT does a great job showing how the main symbols and character arguments support the theme about balancing past and future. However, it relies heavily on re-explaining the plot rather than diving into how specific word choices and sentence styles create the mood.
+          </p>
+          <div class="panel-scene" style="border-left-color: #2ea043;">
+            <span class="scene-label">Takeaway:</span>
+            Synthesizes character arguments into overarching thematic concepts, but acts more like an essay summarizer than a close-reading linguistic tool.
+          </div>
+        </div>
+      </div>
+
+      <!-- Comparison Card -->
+      <div style="margin-top: 1.5rem; padding: 1.25rem; background: #f8fafc; border: 1px solid var(--border-color); border-radius: var(--radius);">
+        <h3 style="margin-top: 0; font-size: 1.1rem; color: #1f2328; display: flex; align-items: center; gap: 0.5rem;">
+          <span aria-hidden="true">🔁</span> Direct Tool Comparison
+        </h3>
+        <ul style="margin-top: 0.5rem;">
+          <li><strong>ChatGPT:</strong> Acts like a human reader who looks at your whole story. It writes a clear essay to explain what your story means, showing how characters like Clara and Julian stand for big ideas like the past and the future.</li>
+          <li><strong>Voyant Tools:</strong> Acts like a computer counting program. It does not write sentences or understand the plot; instead, it turns the story into graphs, lists, and word clouds to show which words appear most often and how they line up.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Process Notes</h2>
+      <ul>
+        <li><strong>How did you make this?</strong> Analyzed Clara Thorne's short story “The Anchor of Aethelgard” using Voyant Tools to produce quantitative frequency charts, word clouds, and distribution trends. Simultaneously prompted ChatGPT to generate a literary/rhetorical analysis, comparing algorithmic counting with generative interpretation.</li>
+        <li><strong>What tools did you use?</strong> Voyant Tools (distant reading &amp; computational text analysis), ChatGPT (literary/rhetorical analysis).</li>
+        <li><strong>What decisions did you make?</strong> Contrasted quantitative lexical data (such as late-story water motif spikes like <em>reservoir</em>, <em>fluid</em>, <em>rain</em>) with generative thematic summaries (past vs. future symbolism), identifying how each tool complements the weaknesses of the other.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Reflection</h2>
+      <p>Using both Voyant Tools and Chatgpt showed me the main difference between using data to analyze a text and using AI to interpret it. Voyant helped me look at the text without keying in on the story itself. It showed me patterns in the way that the author spoke, like how words related to water, such as <em>fluid</em>, <em>reservoir</em>, and <em>rain</em>, showed more often toward the end. This helped me see important ideas that I probably would not have noticed from just reading the story myself. Voyant was useful because it gave me actual data about the words in the story instead of just my own general analysis or opinion. However, Voyant could only show me the patterns. It could not explain why Clara Thorne used certain words or what those words meant in the bigger story.</p>
+      <p>Chatgpt was more helpful when it came to understanding the main themes of the story and providing logic. It connected characters like Clara and Julian to the conflict between the past and the future. It also helped me see how different parts of the story connected to each other. However, Chatgpt sometimes focused more on summarizing the story instead of using specific words and details from the text as evidence. This showed me that AI can be helpful for coming up with ideas, but I still need to look at the actual text to support those ideas.</p>
+      <p>Overall, I think both tools are useful but in different ways. Voyant is better for finding patterns and word choices, while Chatgpt is better for understanding themes and the bigger meaning of the story. Using both together gives me a better way to analyze a literary work than using only one tool.</p>
+    </section>
+
+    <section class="card">
+      <h2>Attribution &amp; AI Use</h2>
+      <ul>
+        <li><strong>Text Analyzed:</strong> <a href="https://docs.google.com/document/d/1AYm98IcvADlJgbufC0Ls9RRtW42j4Blchu4oJl8Pdr0/edit?usp=sharing" target="_blank" rel="noopener">“The Anchor of Aethelgard” by Clara Thorne (Read full text on Google Docs)</a></li>
+        <li><strong>Tools Used:</strong> Voyant Tools, ChatGPT</li>
+        <li><strong>GPT Prompt:</strong> &ldquo;Can you please provide a literary/rhetorical analysis of…&rdquo;</li>
+        <li><strong>What AI Generated:</strong> Thematic analysis linking character dynamics to themes of past vs. future.</li>
+        <li><strong>What You Changed or Decided:</strong> Evaluated AI summary against actual textual evidence and quantitative frequency data from Voyant Tools to test validity.</li>
+        <li><strong>Limitations:</strong> Voyant lacks reasoning and logic; GPT doesn't have much creativity and relies on re-explaining the plot rather than close stylistic analysis.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>DH101: Critical Making &bull; <a href="accessibility.html">Accessibility Statement</a> &bull; <a href="makes/week06.md">View Week 6 Markdown Document</a></p>
+    </div>
+  </footer>
+</body>
+</html>
