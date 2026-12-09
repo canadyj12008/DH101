@@ -13,4 +13,4 @@ I have tried to make it accessible by:
 
 ## Contact & Feedback
 
-If you encounter barriers, please contact me at [canady_j1@denison.edu](mailto:canady_j1@denison.edu) (or [canady_j1@deniso.edu](mailto:canady_j1@deniso.edu)).
+If you encounter barriers, please contact me at [canady_j1@denison.edu](mailto:canady_j1@denison.edu) (or [canady_j1@denison.edu](mailto:canady_j1@deniso.edu)).

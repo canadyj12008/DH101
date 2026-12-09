@@ -1,6 +1,6 @@
 /* ==========================================================================
    DH101 Digital Humanities Portfolio – Dark Navy, Charcoal & Electric Blue
-   WCAG 2.1 AA Compliant Stylesheet
+   Shared site stylesheet
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap');
@@ -29,7 +29,10 @@
   /* Typography Colors (All WCAG AA/AAA tested on --bg-surface #111827) */
   --text-primary: #f8fafc;        /* 17.6:1 */
   --text-body: #e2e8f0;           /* 14.3:1 */
-  --text-muted: #94a3b8;          /* 6.6:1 */
+  --text-muted: #b4c2d6;
+  --link-color: var(--electric-blue);
+  --link-hover-color: var(--electric-blue-bright);
+  --focus-color: var(--electric-blue-bright);
 
   /* Borders & Effects */
   --border-subtle: rgba(148, 163, 184, 0.16);
@@ -82,7 +85,7 @@ input:focus-visible,
 iframe:focus-visible,
 video:focus-visible,
 summary:focus-visible {
-  outline: 3px solid var(--electric-blue);
+  outline: 3px solid var(--focus-color);
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -137,14 +140,15 @@ p:last-child {
 }
 
 a {
-  color: var(--electric-blue);
+  color: var(--link-color);
+  text-decoration-line: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
   transition: color 0.18s ease;
 }
 
 a:hover {
-  color: var(--electric-blue-bright);
+  color: var(--link-hover-color);
 }
 
 code {
@@ -167,7 +171,7 @@ code {
    Navigation Bar
    ========================================================================== */
 .site-nav {
-  background: rgba(6, 10, 20, 0.85);
+  background: #060a14;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-subtle);
@@ -1262,7 +1266,7 @@ li strong {
 footer {
   margin-top: 3.5rem;
   border-top: 1px solid var(--border-subtle);
-  background: rgba(6, 10, 20, 0.85);
+  background: #060a14;
   text-align: center;
   padding: 2.25rem 0 2.75rem;
   color: var(--text-muted);
@@ -1739,5 +1743,33 @@ footer a:hover {
   .home-hero::before {
     animation: none;
   }
+}
+
+
+/* Existing light assignment cards use the same typography with dark ink. */
+.light-surface {
+  --text-primary: #1f2328;
+  --text-body: #24292f;
+  --text-muted: #475569;
+  --link-color: #1e40af;
+  --link-hover-color: #172554;
+  --focus-color: #1e40af;
+  color: var(--text-body);
+}
+
+.light-surface .panel-scene {
+  background: #192338;
+  color: #e2e8f0;
+}
+
+.assignment-action {
+  background: var(--primary-btn);
+  color: #fff;
+}
+
+.assignment-action:hover,
+.assignment-action:focus-visible {
+  background: var(--primary-btn-hover);
+  color: #fff;
 }
 
