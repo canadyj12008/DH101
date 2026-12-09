@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Week 7 – Mapping AI Worlds</title>
   <link rel="stylesheet" href="style.css">
+  <script src="project-nav.js" defer></script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -12,19 +13,59 @@
   <nav class="site-nav" aria-label="Main Navigation">
     <div class="container nav-container">
       <span class="nav-brand">DH101</span>
-      <div class="nav-links">
-        <a href="index.html">Week 3: Selfie</a>
-        <a href="week04.html">Week 4: Comic</a>
-        <a href="week05.html">Week 5: GIF</a>
-        <a href="week06.html">Week 6: Text Analysis</a>
-        <a href="week07.html" class="active" aria-current="page">Week 7: Map</a>
-        <a href="week08.html">Week 8: Network</a>
-        <a href="week09.html">Week 9: Music</a>
-        <a href="week10.html">Week 10: Game</a>
-        <a href="week11.html">Week 11: Labor</a>
-        <a href="week12.html">Week 12: Ecology</a>
-        <a href="week13.html">Week 13: Futures</a>
-        <a href="accessibility.html">Accessibility</a>
+      <div class="nav-gallery">
+        <button class="nav-arrow nav-arrow--previous" type="button" aria-label="Scroll projects left" aria-controls="project-navigation" hidden><span aria-hidden="true">&#8592;</span></button>
+        <div class="nav-track" id="project-navigation">
+          <a class="nav-card" href="index.html">
+            <span class="nav-thumb"><img src="assets/images/week03-ai-selfie.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 3</span> Selfie</span>
+          </a>
+          <a class="nav-card" href="week04.html">
+            <span class="nav-thumb"><img src="assets/images/week04-panel-1.jpg" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 4</span> Comic</span>
+          </a>
+          <a class="nav-card" href="week05.html">
+            <span class="nav-thumb" aria-hidden="true">&#9654;<video src="assets/images/week05-court-celebration.mp4" muted playsinline preload="metadata" tabindex="-1"></video></span>
+            <span class="nav-caption"><span class="nav-week">Week 5</span> GIF</span>
+          </a>
+          <a class="nav-card" href="week06.html">
+            <span class="nav-thumb nav-thumb--words" aria-hidden="true"><strong>ANCHOR</strong><span>story</span><span>themes</span></span>
+            <span class="nav-caption"><span class="nav-week">Week 6</span> Text Analysis</span>
+          </a>
+          <a class="nav-card" href="week07.html" aria-current="page">
+            <span class="nav-thumb nav-thumb--map" aria-hidden="true">&#128506;&#65039;</span>
+            <span class="nav-caption"><span class="nav-week">Week 7</span> Map</span>
+          </a>
+          <a class="nav-card" href="week08.html">
+            <span class="nav-thumb"><img src="assets/images/week08-palladio-network.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 8</span> Network</span>
+          </a>
+          <a class="nav-card" href="week09.html">
+            <span class="nav-thumb nav-thumb--music" aria-hidden="true">&#127911;</span>
+            <span class="nav-caption"><span class="nav-week">Week 9</span> Music</span>
+          </a>
+          <a class="nav-card" href="week10.html">
+            <span class="nav-thumb nav-thumb--game" aria-hidden="true">&#127918;</span>
+            <span class="nav-caption"><span class="nav-week">Week 10</span> Game</span>
+          </a>
+          <a class="nav-card" href="week11.html">
+            <span class="nav-thumb"><img src="assets/images/week11-infographic.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 11</span> Labor</span>
+          </a>
+          <a class="nav-card" href="week12.html">
+            <span class="nav-thumb"><img src="assets/images/week12-carbon-infographic.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 12</span> Ecology</span>
+          </a>
+          <a class="nav-card" href="week13.html">
+            <span class="nav-thumb"><img src="assets/images/week13-speculative-flyer.png" alt="" loading="lazy"></span>
+            <span class="nav-caption"><span class="nav-week">Week 13</span> Futures</span>
+          </a>
+          <a class="nav-card" href="accessibility.html">
+            <span class="nav-thumb nav-thumb--access" aria-hidden="true">&#9855;&#65039;</span>
+            <span class="nav-caption">Accessibility</span>
+          </a>
+        </div>
+        <button class="nav-arrow nav-arrow--next" type="button" aria-label="Scroll projects right" aria-controls="project-navigation" hidden><span aria-hidden="true">&#8594;</span></button>
       </div>
     </div>
   </nav>

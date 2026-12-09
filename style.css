@@ -1352,3 +1352,196 @@ footer a:hover {
     transform: none !important;
   }
 }
+
+/* Project navigation gallery */
+.site-nav {
+  padding: 0.2rem 0;
+}
+
+.site-nav .nav-container {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.65rem;
+  max-width: 1440px;
+}
+
+.nav-gallery {
+  --nav-card-width: 8.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.nav-track {
+  display: flex;
+  flex: 1;
+  gap: 0.65rem;
+  min-width: 0;
+  overflow-x: auto;
+  padding: 10px;
+  scroll-padding-inline: 10px;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: #365878 transparent;
+}
+
+.nav-card {
+  flex: 0 0 var(--nav-card-width);
+  display: grid;
+  grid-template-rows: 3.1rem 1fr;
+  overflow: hidden;
+  scroll-snap-align: start;
+  border: 1px solid #315575;
+  border-radius: var(--radius-md);
+  background: #101a2d;
+  color: var(--text-primary);
+  text-decoration: none;
+  box-shadow: 0 0 6px rgba(56, 189, 248, 0.14);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.nav-card[aria-current="page"] {
+  background: #172e50;
+  border-color: var(--electric-blue);
+  box-shadow: 0 0 9px rgba(56, 189, 248, 0.5);
+}
+
+@media (hover: hover) {
+  .nav-card:hover {
+    transform: scale(1.04);
+    border-color: var(--electric-blue-bright);
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
+  }
+}
+
+.nav-card:focus-visible,
+.nav-arrow:focus-visible {
+  outline-color: #fff;
+  border-radius: var(--radius-md);
+}
+
+.nav-thumb {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, var(--thumb-color, #204e79), #101a32 80%);
+  color: #e4f6ff;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.nav-thumb img,
+.nav-thumb video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nav-thumb img {
+  object-position: center var(--crop, 50%);
+}
+
+.nav-card[href="index.html"] { --crop: 36%; }
+.nav-card[href="week08.html"] { --crop: 53%; }
+.nav-card[href="week11.html"] { --crop: 29%; }
+.nav-card[href="week12.html"] { --crop: 38%; }
+.nav-card[href="week13.html"] { --crop: 34%; }
+
+.nav-thumb--words {
+  grid-template-columns: auto auto;
+  align-content: center;
+  gap: 3px 6px;
+  font: 600 0.55rem/1 var(--font-mono);
+  color: #bce7ff;
+  --thumb-color: #3d397c;
+}
+
+.nav-thumb--words strong {
+  grid-row: span 2;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.nav-thumb--map {
+  --thumb-color: #126365;
+  background-image:
+    repeating-linear-gradient(90deg, transparent 0 15px, #78d5f328 15px 16px),
+    repeating-linear-gradient(0deg, transparent 0 11px, #78d5f328 11px 12px),
+    radial-gradient(ellipse at center, var(--thumb-color), #101a32 80%);
+}
+
+.nav-thumb--music { --thumb-color: #764665; }
+.nav-thumb--game { --thumb-color: #4d3e86; }
+.nav-thumb--access { --thumb-color: #176782; }
+
+.nav-caption {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.12rem;
+  padding: 0.34rem 0.5rem;
+  border-top: 1px solid rgba(125, 211, 252, 0.2);
+  font: 700 0.84rem/1.2 var(--font-display);
+}
+
+.nav-week {
+  color: #bae6fd;
+  font: 600 0.62rem/1.2 var(--font-mono);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.nav-arrow {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid #315575;
+  border-radius: var(--radius-md);
+  background: #111d33;
+  color: #e4f6ff;
+  font: 1.35rem/1 var(--font-sans);
+  cursor: pointer;
+}
+
+.nav-arrow[hidden] { display: none; }
+
+.nav-arrow[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.nav-arrow:hover:not([aria-disabled="true"]) {
+  background: #1c3555;
+  border-color: var(--electric-blue);
+}
+
+@media (max-width: 600px) {
+  .site-nav .nav-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding-inline: 0.55rem;
+  }
+
+  .site-nav .nav-brand {
+    padding-inline: 0.15rem;
+    font-size: 0.9rem;
+  }
+
+  .nav-gallery {
+    --nav-card-width: 7.25rem;
+    gap: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-card:hover {
+    transform: none;
+  }
+}
+
