@@ -4,7 +4,7 @@
 **Course:** DH 101  
 **Student Name:** Jake Canady  
 **Tool Used:** Twine (SugarCube / Harlowe) & ChatGPT  
-**Playable Game Link:** [Play "The Last Defender" on Twine](https://twinery.org/2/#/stories/8625ffa9-0901-4821-9a4a-22d2d60539c5/play)  
+**Playable Game Link:** <a href="../the-last-defender.html" target="_blank" rel="noopener">Play "The Last Defender" on Twine</a>  
 
 ---
 
@@ -12,7 +12,7 @@
 
 ### Interactive Twine Game: *The Last Defender*
 
-🎮 **[Click to Play "The Last Defender" in Your Browser](https://twinery.org/2/#/stories/8625ffa9-0901-4821-9a4a-22d2d60539c5/play)**
+🎮 **<a href="../the-last-defender.html" target="_blank" rel="noopener">Click to Play "The Last Defender" in Your Browser</a>**
 
 *The Last Defender* is a choice-driven interactive narrative exploring human agency, artificial intelligence, and heroic responsibility in the embattled city of New Haven.
 
